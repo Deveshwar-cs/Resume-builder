@@ -73,16 +73,40 @@ function generateResume() {
   saveData();
 }
 
+// function downloadPDF() {
+//   const resume = document.getElementById("resume");
+
+//   html2pdf().set({
+//     margin: 0.4,
+//     filename: "My_Resume.pdf",
+//     html2canvas: { scale: 2 },
+//     jsPDF: { format: "a4", orientation: "portrait" }
+//   }).from(resume).save();
+// }
+
 function downloadPDF() {
   const resume = document.getElementById("resume");
 
+  resume.classList.add("pdf-mode");
+
   html2pdf().set({
-    margin: 0.4,
+    margin: 0,
     filename: "My_Resume.pdf",
-    html2canvas: { scale: 2 },
-    jsPDF: { format: "a4", orientation: "portrait" }
-  }).from(resume).save();
+    image: { type: "jpeg", quality: 1 },
+    html2canvas: {
+      scale: 2,
+      scrollY: 0,
+      windowHeight: resume.scrollHeight
+    },
+    jsPDF: { unit: "pt", format: "a4", orientation: "portrait" }
+  })
+    .from(resume)
+    .save()
+    .then(() => {
+      resume.classList.remove("pdf-mode");
+    });
 }
+
 
 document.getElementById("photo").addEventListener("change", function () {
   const file = this.files[0];
