@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* FORM */
+.form-section {
+  background: #ffffff;
+  padding: 25px;
+  width: 45%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+  margin-bottom: 15px;
+}
+
+.form-section h3 {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* BUTTONS */
+button {
+  padding: 12px;
+  width: 100%;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* RESUME PREVIEW */
+.resume-section {
+  background: white;
+  padding: 30px;
+  width: 55%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow-y: auto;
+}
+
+.resume-section h2 {
+  margin-bottom: 5px;
+}
+
+.resume-section p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.resume-section h3 {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ------------------ */
+/* RESPONSIVE */
+/* ------------------ */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .form-section,
+  .resume-section {
+    width: 100%;
+  }
+}
+
+
+.photo-container {
+  display: none;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.photo-container img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ccc;
+}

@@ -1,0 +1,12 @@
+.resume-section {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.resume-section h2 {
+  color: #007bff;
+  text-transform: uppercase;
+}
+
+.resume-section h3 {
+  border-bottom: 2px solid #007bff;
+}

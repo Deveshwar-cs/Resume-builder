@@ -1,0 +1,27 @@
+.resume-section {
+  font-family: "Times New Roman", serif;
+  color: #222;
+}
+
+.resume-section h2 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.resume-section p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.resume-section h3 {
+  margin-top: 22px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+}
+
+.photo-container img {
+  border-radius: 50%;
+}
